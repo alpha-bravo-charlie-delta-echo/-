@@ -3,11 +3,7 @@ import java.net.*;
 import java.util.Scanner;
 import javax.swing.JOptionPane;
 
-/**
- * スレッドを使わない最小限のソケット通信サンプル
- * サーバー：1接続のみを受け入れて受信内容をエコーで返す
- * クライアント：サーバーに接続して1行を送受信
- */
+
 public class ChatApp {
 
     public static void main(String[] args) {
